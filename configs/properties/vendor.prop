@@ -1,3 +1,5 @@
+persist.vendor.data.iwlan.enable=true
+
 # Audio
 persist.vendor.audio.misoundasc=true
 persist.vendor.audio.misound.disable=true
