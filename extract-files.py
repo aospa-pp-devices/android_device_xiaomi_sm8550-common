@@ -225,6 +225,8 @@ blob_fixups: blob_fixups_user_type = {
             'libbase.so',
             'libbase-v33.so'
         ),
+    'vendor/bin/qguard' : blob_fixup()
+        .add_needed('libbase_shim.so'),
     (
         'vendor/bin/hw/android.hardware.security.keymint-service-qti',
         'vendor/lib64/libqtikeymint.so',
