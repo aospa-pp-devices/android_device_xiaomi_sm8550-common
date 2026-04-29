@@ -21,7 +21,7 @@ from extract_utils.main import (
 namespace_imports = [
     'hardware/xiaomi',
     'vendor/qcom/common/system/telephony',
-    'vendor/qcom/common/vendor/adreno-t',
+    'vendor/qcom/common/vendor/adreno/t',
     'vendor/qcom/common/vendor/display/5.15',
 ]
 
