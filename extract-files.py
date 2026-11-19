@@ -234,6 +234,11 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libqtikeymint.so',
     ): blob_fixup()
         .add_needed('android.hardware.security.rkp-V3-ndk.so'),
+    'vendor/etc/init/vendor.xiaomi.hardware.micharge@1.0-service.rc': blob_fixup()
+        .regex_replace(
+            'chmod 0660 /sys/class/qcom-battery/night_charging',
+            'chmod 0666 /sys/class/qcom-battery/night_charging',
+        ),
     'vendor/etc/seccomp_policy/c2audio.vendor.ext-arm64.policy': blob_fixup()
         .add_line_if_missing('setsockopt: 1'),
     'vendor/etc/seccomp_policy/qwesd@2.0.policy': blob_fixup()
